@@ -1,0 +1,79 @@
+5fold
+
+1> Best hyperparameters found:
+{'subsample': 0.6, 'n_estimators': 500, 'min_child_weight': 1, 'max_depth': 3, 'learning_rate': 0.05, 'gamma': 0, 'colsample_bytree': 0.6}
+
+Test RMSE: 23237.3293
+Test R²: 0.9081
+
+
+2> Best hyperparameters found:
+{'subsample': 0.8, 'n_estimators': 1000, 'min_child_weight': 1, 'max_depth': 4, 'learning_rate': 0.01, 'gamma': 0.1, 'colsample_bytree': 0.6}
+
+Test RMSE: 22546.5327
+Test R²: 0.9135
+
+
+3> Best hyperparameters found:
+{'subsample': 0.6, 'n_estimators': 1000, 'min_child_weight': 2, 'max_depth': 4, 'learning_rate': 0.01, 'gamma': 0.05, 'colsample_bytree': 0.6}
+
+Test RMSE: 22687.6923
+Test R²: 0.9124
+
+4> Best hyperparameters found:
+{'subsample': 0.7, 'n_estimators': 750, 'min_child_weight': 2, 'max_depth': 3, 'learning_rate': 0.05, 'gamma': 0, 'colsample_bytree': 0.6}
+
+Test RMSE: 22188.5944
+Test R²: 0.9163
+
+5> Best hyperparameters found:
+{'subsample': 0.8, 'n_estimators': 500, 'min_child_weight': 1, 'max_depth': 3, 'learning_rate': 0.05, 'gamma': 0.1, 'colsample_bytree': 0.6}
+
+Test RMSE: 22769.8132
+Test R²: 0.9118
+
+6> Best hyperparameters found:
+{'subsample': 0.7, 'n_estimators': 1250, 'min_child_weight': 1, 'max_depth': 3, 'learning_rate': 0.025, 'gamma': 0.1, 'colsample_bytree': 0.6}
+
+Test RMSE: 22456.8662
+Test R²: 0.9142
+
+7> Best hyperparameters found:
+{'subsample': 0.7, 'n_estimators': 500, 'min_child_weight': 2, 'max_depth': 4, 'learning_rate': np.float64(0.04), 'gamma': 0, 'colsample_bytree': 0.5}
+
+Test RMSE: 22092.2704
+Test R²: 0.9170
+
+8> Best hyperparameters found:
+{'subsample': 0.7, 'n_estimators': 1900, 'min_child_weight': 2, 'max_depth': 4, 'learning_rate': np.float64(0.01), 'gamma': 0, 'colsample_bytree': 0.7}
+
+Test RMSE: 22082.8293
+Test R²: 0.9170
+
+9> Best hyperparameters found:
+{'subsample': 0.6, 'n_estimators': 1700, 'min_child_weight': 2, 'max_depth': 4, 'learning_rate': np.float64(0.05), 'gamma': 0.1, 'colsample_bytree': 0.6}
+
+Test RMSE: 21731.4000
+Test R²: 0.9197
+
+Largest hyperparameter domain used:
+10> Best hyperparameters found:
+{'subsample': 0.8, 'n_estimators': 1900, 'min_child_weight': 2, 'max_depth': 3, 'learning_rate': np.float64(0.16), 'gamma': 0.1, 'colsample_bytree': 0.7}
+
+Test RMSE: 24094.3960
+Test R²: 0.9012
+
+
+10 fold
+
+21> Best hyperparameters found:
+{'subsample': 0.6, 'n_estimators': 750, 'min_child_weight': 1, 'max_depth': 3, 'learning_rate': 0.025, 'gamma': 0.1, 'colsample_bytree': 0.6}        
+
+Test RMSE: 22102.4406
+Test R²: 0.9169
+
+22> Best hyperparameters found:
+{'subsample': 0.8, 'n_estimators': 1300, 'min_child_weight': 1, 'max_depth': 4, 'learning_rate': np.float64(0.03), 'gamma': 0, 'colsample_bytree': 0.5}
+
+Test RMSE: 21892.2518
+Test R²: 0.9185
